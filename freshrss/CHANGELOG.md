@@ -1,9 +1,5 @@
-## What’s changed
+# Changelog since v1.0.14
+- Merge pull request #217 from einschmidt/renovate/einschmidt-workflows-0.x
 
-## 🐛 Bug fixes
-
-- Update php84 folder pathes @einschmidt ([#216](https://github.com/einschmidt/app-freshrss/pull/216))
-
-## 🧰 Maintenance
-
-- Update deprecated bashio commands @einschmidt ([#218](https://github.com/einschmidt/app-freshrss/pull/218))
+⬆️ Update einschmidt/workflows action to v0.1.3 
+- ⬆️ Update einschmidt/workflows action to v0.1.3 

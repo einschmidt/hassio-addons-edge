@@ -1,5 +1,5 @@
 name: Pocket ID
-version: 28a0628
+version: 3b6fac4
 slug: pocket-id
 description: Simple OIDC provider for passkey authentication
 url: https://github.com/einschmidt/app-pocket-id

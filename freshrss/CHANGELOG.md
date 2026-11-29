@@ -1,6 +1,9 @@
-# Changelog since v1.0.13
-- Adapt execution command for php-fpm84 
-- Merge pull request #216 from einschmidt:fixphp84
+## What’s changed
 
-Update php84 folder pathes 
-- Update php84 folder pathes 
+## 🐛 Bug fixes
+
+- Update php84 folder pathes @einschmidt ([#216](https://github.com/einschmidt/app-freshrss/pull/216))
+
+## 🧰 Maintenance
+
+- Update deprecated bashio commands @einschmidt ([#218](https://github.com/einschmidt/app-freshrss/pull/218))

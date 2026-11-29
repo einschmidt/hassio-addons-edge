@@ -1,5 +1,5 @@
 name: LLDAP
-version: bedcdf6
+version: d288432
 slug: lldap
 description: Lightweight Authentication Server
 url: https://github.com/einschmidt/app-lldap

@@ -1,4 +1,8 @@
 # Changelog since v3.1.6
+- Merge pull request #318 from einschmidt/renovate/einschmidt-workflows-0.x
+
+⬆️ Update einschmidt/workflows action to v0.1.3 
+- ⬆️ Update einschmidt/workflows action to v0.1.3 
 - Merge pull request #317 from einschmidt/renovate/app-base-image
 
 ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.0 

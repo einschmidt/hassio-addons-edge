@@ -198,10 +198,10 @@ SOFTWARE.
 [fusion-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
 [fusion-armv7-shield]: https://img.shields.io/badge/armv7-no-red.svg
 [fusion-i386-shield]: https://img.shields.io/badge/i386-no-red.svg
-[addon-lldap]: https://github.com/einschmidt/app-lldap/tree/d288432
-[addon-doc-lldap]: https://github.com/einschmidt/app-lldap/blob/d288432/README.md
+[addon-lldap]: https://github.com/einschmidt/app-lldap/tree/13e6732
+[addon-doc-lldap]: https://github.com/einschmidt/app-lldap/blob/13e6732/README.md
 [lldap-issue]: https://github.com/einschmidt/app-lldap/issues
-[lldap-version-shield]: https://img.shields.io/badge/version-d288432-blue.svg
+[lldap-version-shield]: https://img.shields.io/badge/version-13e6732-blue.svg
 [lldap-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [lldap-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [lldap-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg

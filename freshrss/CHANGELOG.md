@@ -1,4 +1,8 @@
 # Changelog since v1.0.14
+- Merge pull request #221 from einschmidt/renovate/alpine_3_24-nginx-1.x
+
+⬆️ Update alpine_3_24/nginx to v1.30.8-r2 
+- ⬆️ Update alpine_3_24/nginx to v1.30.8-r2 
 - ⬆️ Update alpine_3_24/nginx to v1.30.8-r1 (#220)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

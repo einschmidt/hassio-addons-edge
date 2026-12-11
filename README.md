@@ -180,10 +180,10 @@ SOFTWARE.
 [caddy-2-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
 [caddy-2-armv7-shield]: https://img.shields.io/badge/armv7-no-red.svg
 [caddy-2-i386-shield]: https://img.shields.io/badge/i386-no-red.svg
-[addon-freshrss]: https://github.com/einschmidt/app-freshrss/tree/dd1542c
-[addon-doc-freshrss]: https://github.com/einschmidt/app-freshrss/blob/dd1542c/README.md
+[addon-freshrss]: https://github.com/einschmidt/app-freshrss/tree/ba7e738
+[addon-doc-freshrss]: https://github.com/einschmidt/app-freshrss/blob/ba7e738/README.md
 [freshrss-issue]: https://github.com/einschmidt/app-freshrss/issues
-[freshrss-version-shield]: https://img.shields.io/badge/version-dd1542c-blue.svg
+[freshrss-version-shield]: https://img.shields.io/badge/version-ba7e738-blue.svg
 [freshrss-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [freshrss-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [freshrss-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg

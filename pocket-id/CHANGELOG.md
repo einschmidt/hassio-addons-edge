@@ -1,4 +1,9 @@
 # Changelog since v1.4.11
+- Merge pull request #137 from einschmidt/renovate/pocket-id-pocket-id-3.x
+
+⬆️ Update pocket-id/pocket-id to v3 
+- Add breaking version 
+- ⬆️ Update pocket-id/pocket-id to v3 
 - ⬆️ Update App base image to v21.1.1 (#136)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

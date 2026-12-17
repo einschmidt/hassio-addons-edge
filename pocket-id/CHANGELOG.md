@@ -1,5 +1,5 @@
-# Changelog since v1.5.0
-- Merge pull request #138 from einschmidt/renovate/pocket-id-pocket-id-3.x
+## What’s changed
 
-⬆️ Update pocket-id/pocket-id to v3.1.0 
-- ⬆️ Update pocket-id/pocket-id to v3.1.0 
+## ⬆️ Dependency updates
+
+- ⬆️ Update pocket-id/pocket-id to v3.2.0 @[renovate[bot]](https://github.com/apps/renovate) ([#139](https://github.com/einschmidt/app-pocket-id/pull/139))

@@ -1,4 +1,13 @@
 # Changelog since v3.1.6
+- Merge pull request #321 from einschmidt/renovate/alpine_3_25-nss-tools-3.x
+
+⬆️ Update alpine_3_25/nss-tools to v3.134-r0 
+- ⬆️ Update alpine_3_25/nss-tools to v3.134-r0 
+- Merge pull request #320 from einschmidt/renovate/major-app-base-image
+
+⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 
+- Adapt renovate for upstream alpine version 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 (#319)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

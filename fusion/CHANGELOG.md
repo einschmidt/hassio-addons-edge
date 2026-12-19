@@ -1,4 +1,9 @@
 # Changelog since v0.2.6
+- Merge pull request #51 from einschmidt/renovate/major-add-on-base-image
+
+⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 
+- Align renovate with upstream image version 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 (#50)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

@@ -1,5 +1,5 @@
-## What’s changed
+# Changelog since v1.5.2
+- Merge pull request #140 from einschmidt/renovate/major-app-base-image
 
-## ⬆️ Dependency updates
-
-- ⬆️ Update pocket-id/pocket-id to v3.2.0 @[renovate[bot]](https://github.com/apps/renovate) ([#139](https://github.com/einschmidt/app-pocket-id/pull/139))
+⬆️ Update App base image to v22 
+- ⬆️ Update App base image to v22 

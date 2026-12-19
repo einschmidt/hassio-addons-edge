@@ -1,4 +1,9 @@
 # Changelog since v1.0.9
+- Merge pull request #295 from einschmidt/renovate/major-add-on-base-image
+
+⬆️ Update Add-on base image to v22 
+- Align renovate with upstream image 
+- ⬆️ Update Add-on base image to v22 
 - ⬆️ Update alpine_3_24/nginx to v1.30.9-r0 (#294)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 

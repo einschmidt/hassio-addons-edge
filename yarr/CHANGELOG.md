@@ -1,4 +1,9 @@
 # Changelog since v1.0.9
+- SC fixes 
+- Merge pull request #297 from einschmidt/env-setup
+
+Set defaults via environment variables 
+- Set defaults via environment variables 
 - Merge pull request #296 from einschmidt/renovate/nkanaev-yarr-3.x
 
 ⬆️ Update nkanaev/yarr to v3 

@@ -1,4 +1,8 @@
 # Changelog since v1.0.9
+- Merge pull request #296 from einschmidt/renovate/nkanaev-yarr-3.x
+
+⬆️ Update nkanaev/yarr to v3 
+- ⬆️ Update nkanaev/yarr to v3 
 - Merge pull request #295 from einschmidt/renovate/major-add-on-base-image
 
 ⬆️ Update Add-on base image to v22 

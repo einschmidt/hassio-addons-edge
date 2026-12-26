@@ -1,27 +1,12 @@
-# Changelog since v1.0.14
-- Merge pull request #224 from einschmidt/renovate/alpine_3_25-git-2.x
+## What’s changed
 
-⬆️ Update alpine_3_25/git to v2.56.1-r0 
-- ⬆️ Update alpine_3_25/git to v2.56.1-r0 
-- Merge pull request #223 from einschmidt/renovate/major-app-base-image
+## ⬆️ Dependency updates
 
-⬆️ Update App base image to v22 
-- Align renovate with upstream image version 
-- ⬆️ Update App base image to v22 
-- ⬆️ Update alpine_3_24/nginx to v1.30.9-r0 (#222)
-
-Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
-- Merge pull request #221 from einschmidt/renovate/alpine_3_24-nginx-1.x
-
-⬆️ Update alpine_3_24/nginx to v1.30.8-r2 
-- ⬆️ Update alpine_3_24/nginx to v1.30.8-r2 
-- ⬆️ Update alpine_3_24/nginx to v1.30.8-r1 (#220)
-
-Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
-- ⬆️ Update App base image to v21.1.1 (#219)
-
-Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
-- Merge pull request #217 from einschmidt/renovate/einschmidt-workflows-0.x
-
-⬆️ Update einschmidt/workflows action to v0.1.3 
-- ⬆️ Update einschmidt/workflows action to v0.1.3 
+- ⬆️ Update einschmidt/workflows action to v0.1.3 @[renovate[bot]](https://github.com/apps/renovate) ([#217](https://github.com/einschmidt/app-freshrss/pull/217))
+- ⬆️ Update App base image to v21.1.1 @[renovate[bot]](https://github.com/apps/renovate) ([#219](https://github.com/einschmidt/app-freshrss/pull/219))
+- ⬆️ Update alpine_3_24/nginx to v1.30.8-r1 @[renovate[bot]](https://github.com/apps/renovate) ([#220](https://github.com/einschmidt/app-freshrss/pull/220))
+- ⬆️ Update alpine_3_24/nginx to v1.30.8-r2 @[renovate[bot]](https://github.com/apps/renovate) ([#221](https://github.com/einschmidt/app-freshrss/pull/221))
+- ⬆️ Update alpine_3_24/nginx to v1.30.9-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#222](https://github.com/einschmidt/app-freshrss/pull/222))
+- ⬆️ Update App base image to v22 @[renovate[bot]](https://github.com/apps/renovate) ([#223](https://github.com/einschmidt/app-freshrss/pull/223))
+- ⬆️ Update alpine_3_25/git to v2.56.1-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#224](https://github.com/einschmidt/app-freshrss/pull/224))
+- ⬆️ Update FreshRSS/FreshRSS to v1.31.1 @[renovate[bot]](https://github.com/apps/renovate) ([#225](https://github.com/einschmidt/app-freshrss/pull/225))

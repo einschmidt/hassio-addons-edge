@@ -1,5 +1,4 @@
-## What’s changed
+# Changelog since v1.5.5
+- ⬆️ Update App base image to v22.0.1 (#144)
 
-## ⬆️ Dependency updates
-
-- ⬆️ Update pocket-id/pocket-id to v3.5.0 @[renovate[bot]](https://github.com/apps/renovate) ([#143](https://github.com/einschmidt/app-pocket-id/pull/143))
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
